@@ -1,5 +1,5 @@
 # Header: GridGuard_Thermal
-# Sector: ENERGY_GRID
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

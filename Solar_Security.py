@@ -1,5 +1,5 @@
 # Header: Solar_Security
-# Sector: DEFENSE_IB
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

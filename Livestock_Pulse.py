@@ -1,5 +1,5 @@
 # Header: Livestock_Pulse
-# Sector: AG_FOOD
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

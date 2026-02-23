@@ -1,5 +1,5 @@
 # Header: Jet_Blade_Audit
-# Sector: DEFENSE_IB
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

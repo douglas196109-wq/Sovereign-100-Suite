@@ -1,5 +1,5 @@
 # Header: AgriTruth_Citrus
-# Sector: AG_FOOD
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

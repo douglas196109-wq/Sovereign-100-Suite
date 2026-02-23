@@ -1,5 +1,5 @@
 # Header: AgriTruth_Grain
-# Sector: AG_FOOD
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

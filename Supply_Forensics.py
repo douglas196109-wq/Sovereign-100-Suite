@@ -1,5 +1,5 @@
 # Header: Supply_Forensics
-# Sector: DEFENSE_IB
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

@@ -1,5 +1,5 @@
 # Header: Chemical_Audit_Glyphosate
-# Sector: AG_FOOD
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

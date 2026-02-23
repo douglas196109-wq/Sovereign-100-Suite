@@ -1,5 +1,5 @@
 # Header: Organic_Verify
-# Sector: AG_FOOD
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

@@ -1,5 +1,5 @@
 # Header: Line_Load_Truth
-# Sector: ENERGY_GRID
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json

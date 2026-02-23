@@ -1,5 +1,5 @@
 # Header: Weapon_System_Battery
-# Sector: DEFENSE_IB
+# Sector: VANGUARD_AGRI_DEFENSE
 
 import hashlib
 import json
